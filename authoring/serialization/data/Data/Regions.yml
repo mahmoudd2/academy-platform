@@ -1,0 +1,23 @@
+﻿---
+ID: "061a4415-1c45-4992-b2cd-b74f9a72d331"
+Parent: "2e18bcde-6ace-41e4-8dac-a21565a1fd2b"
+Template: "1cf296c3-c097-4ffa-8f02-d5523e13897c"
+Path: "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data/Regions"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261203T160941Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ebd37447-d551-409b-ae7c-48472796813b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T160941Z

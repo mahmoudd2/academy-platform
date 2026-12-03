@@ -1,0 +1,47 @@
+﻿---
+ID: "a6a3c870-3c63-4e48-9512-a54b795ca2cc"
+Parent: "b1e32ebf-8f3a-49e2-948a-b3723673361c"
+Template: "f8657e00-2748-4ba1-acee-d8c49622b9d8"
+Path: "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data/Airports/Cairo"
+SharedFields:
+- ID: "504c5863-9a0d-480f-b3f9-c619dc3a0c57"
+  Hint: Code
+  Value: CAI
+- ID: "5fcfa133-db01-4ce0-8b35-12230330c39f"
+  Hint: Region
+  Value: "{4C8D3D34-E887-4D40-8B2B-CF7C50B77AF1}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "7bd9238f-ad9b-4e46-8c82-df6813e6aa18"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "10e43ce8-2b96-47b2-92a9-6217fdd7e44d"
+      Hint: Name
+      Value: Cairo
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261203T163607Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "6afe8ebd-6ff5-43d8-9c03-2e30aa070f9d"
+      Hint: City
+      Value: Cairo
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "106c7db9-22df-407d-af68-b796f4568de9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T190748Z

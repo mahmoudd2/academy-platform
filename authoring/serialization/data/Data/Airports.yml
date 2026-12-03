@@ -1,0 +1,23 @@
+﻿---
+ID: "b1e32ebf-8f3a-49e2-948a-b3723673361c"
+Parent: "2e18bcde-6ace-41e4-8dac-a21565a1fd2b"
+Template: "aac7fc10-7054-4d4a-8721-aa37fe7e15e9"
+Path: "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data/Airports"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261203T161051Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "fc9e421c-303f-4959-83f9-22d38c8eafcd"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T161051Z

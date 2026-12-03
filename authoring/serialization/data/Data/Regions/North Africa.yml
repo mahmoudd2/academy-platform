@@ -1,0 +1,26 @@
+﻿---
+ID: "4c8d3d34-e887-4d40-8b2b-cf7c50b77af1"
+Parent: "061a4415-1c45-4992-b2cd-b74f9a72d331"
+Template: "40721371-f7be-4ce4-a9ee-24ea92bb853b"
+Path: "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data/Regions/North Africa"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261203T163359Z
+    - ID: "6b06ece4-1f1d-49d9-b446-4ec2181b8cd1"
+      Hint: Name
+      Value: North Africa
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "399b9087-6a4c-4c1e-bbbd-de64966e36e0"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T163359Z

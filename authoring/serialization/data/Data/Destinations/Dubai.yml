@@ -1,0 +1,45 @@
+﻿---
+ID: "5c37e93e-4465-466a-b3df-1c7ed08e74f4"
+Parent: "ebccaa76-df44-488a-96ec-d2b5c0ac89ab"
+Template: "3ab54e7a-086d-485e-aef3-ac250a8ffeca"
+Path: "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data/Destinations/Dubai"
+SharedFields:
+- ID: "449feabe-bf8a-4125-a1c0-ca4654701bac"
+  Hint: Region
+  Value: "{BAE0FAD4-D82F-4DE1-ABCE-E9EA62162B62}"
+- ID: "4b79fd22-0a65-4421-8453-37ec08206caf"
+  Hint: From Price
+  Value: 1200
+- ID: "56961e35-fd60-4f8e-8a7b-7a7081ed92c2"
+  Hint: Airport Code
+  Value: DXB
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "bea1e78b-ee6a-43f4-aa30-71f3d4489487"
+- ID: "ec1e0666-86a6-4110-878d-ec3c411e8155"
+  Hint: Airport
+  Value: "{FC7F5A77-0014-47B3-AB11-2E787965E4A9}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T164923Z
+    - ID: "778c001f-ae2c-4f13-a239-67ad57934986"
+      Hint: Name
+      Value: Dubai
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "326004bd-f14e-4966-88df-f0978e3e0bca"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "c1afecfe-105b-4192-b6f9-03b88ac5c5a7"
+      Hint: Summary
+      Value: Experience the city's modern attractions and shopping.
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T190911Z

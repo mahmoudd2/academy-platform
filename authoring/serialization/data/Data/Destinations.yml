@@ -1,0 +1,23 @@
+﻿---
+ID: "ebccaa76-df44-488a-96ec-d2b5c0ac89ab"
+Parent: "2e18bcde-6ace-41e4-8dac-a21565a1fd2b"
+Template: "f057bb7e-6978-4f71-a0d8-e29080e92d7c"
+Path: "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data/Destinations"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T163644Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6c1a8d69-a0f6-4624-b7a7-29552fcc7943"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261124T163644Z

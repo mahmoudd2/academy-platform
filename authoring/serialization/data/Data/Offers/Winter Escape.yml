@@ -1,0 +1,45 @@
+﻿---
+ID: "59253c89-17fe-473f-8011-df4c2f0f6ac9"
+Parent: "e070edb2-0b6d-48df-ac49-8803fd2c839f"
+Template: "faa8fcd1-d0e6-45f1-b7d8-adde8b9320e9"
+Path: "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data/Offers/Winter Escape"
+SharedFields:
+- ID: "0269c89b-7d26-40cd-857c-c0445cb56193"
+  Hint: Valid From
+  Value: 20261215T000000Z
+- ID: "5097625e-44ea-4920-9014-e61e4909d94b"
+  Hint: Valid Until
+  Value: 20270430T000000Z
+- ID: "5c9b3d3c-0a68-499b-b64b-5938b4119649"
+  Hint: Discount Percentage
+  Value: 15
+- ID: "62fd3ecb-fdee-43a0-b6a8-1d98586186fc"
+  Hint: Destination
+  Value: "{783FC1DA-B805-4612-A506-DB2BAE602E7A}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "ff843ce9-7aa7-46a1-9718-3439f534911e"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "15c409e5-f373-462b-826a-9fdd00df4bab"
+      Hint: Terms
+      Value: Available for a limited period and subject to availability.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261203T164747Z
+    - ID: "6be4a62b-28a8-410d-8a3c-a570b11b9ccf"
+      Hint: Title
+      Value: Winter Escape
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "fe315b86-eb99-4d5e-8342-db00c2cf4904"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T164824Z

@@ -1,0 +1,26 @@
+﻿---
+ID: "6cda0bb2-728e-47ec-9b00-cb319ac58101"
+Parent: "061a4415-1c45-4992-b2cd-b74f9a72d331"
+Template: "40721371-f7be-4ce4-a9ee-24ea92bb853b"
+Path: "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data/Regions/Levant"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261203T163345Z
+    - ID: "6b06ece4-1f1d-49d9-b446-4ec2181b8cd1"
+      Hint: Name
+      Value: Levant
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "96f1cb90-3b5b-4303-9df5-e59f553e8d28"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T163345Z

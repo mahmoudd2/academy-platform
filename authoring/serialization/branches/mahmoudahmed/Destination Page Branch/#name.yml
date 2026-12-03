@@ -1,0 +1,28 @@
+﻿---
+ID: "55b14219-cc8e-4880-88c7-16df919697b3"
+Parent: "348bb1b1-2185-4135-b265-9b97c64d5aa2"
+Template: "e50f096d-bbf2-4d4f-85f4-45487e208584"
+Path: /sitecore/templates/Branches/Project/mahmoudahmed/Destination Page Branch/$name
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{3A5A93CA-F9F6-4910-8625-CD022C6DA465}" />
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261203T191517Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "63784c8d-e547-4dcc-86c5-2eea6364104b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T191517Z

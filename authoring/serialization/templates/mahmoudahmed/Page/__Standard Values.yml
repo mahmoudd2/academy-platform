@@ -1,0 +1,46 @@
+﻿---
+ID: "98a73c2b-905b-476a-90bf-27dc1e107f34"
+Parent: "e50f096d-bbf2-4d4f-85f4-45487e208584"
+Template: "e50f096d-bbf2-4d4f-85f4-45487e208584"
+Path: /sitecore/templates/Project/mahmoudahmed/Page/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {E50F096D-BBF2-4D4F-85F4-45487E208584}
+    {C14B6289-8AC2-439C-9E5B-40DE9F820C3F}
+    {3AB54E7A-086D-485E-AEF3-AC250A8FFECA}
+    {FAA8FCD1-D0E6-45F1-B7D8-ADDE8B9320E9}
+    {40721371-F7BE-4CE4-A9EE-24EA92BB853B}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "416e18d4-1124-42e6-8882-8bf8034dd2a3"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T160559Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1f83b8e5-b248-4e7d-8175-4b9676fcdc7f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d36be4d5-9d11-4b6f-b0e1-8f422c4945b6"
+      Hint: Title
+      Value: $name
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T162409Z

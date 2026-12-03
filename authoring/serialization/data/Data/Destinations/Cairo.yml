@@ -1,0 +1,70 @@
+﻿---
+ID: "783fc1da-b805-4612-a506-db2bae602e7a"
+Parent: "ebccaa76-df44-488a-96ec-d2b5c0ac89ab"
+Template: "3ab54e7a-086d-485e-aef3-ac250a8ffeca"
+Path: "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data/Destinations/Cairo"
+SharedFields:
+- ID: "449feabe-bf8a-4125-a1c0-ca4654701bac"
+  Hint: Region
+  Value: "{4C8D3D34-E887-4D40-8B2B-CF7C50B77AF1}"
+- ID: "4b79fd22-0a65-4421-8453-37ec08206caf"
+  Hint: From Price
+  Value: 980
+- ID: "56961e35-fd60-4f8e-8a7b-7a7081ed92c2"
+  Hint: Airport Code
+  Value: CAI
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "7c82b3a1-ef87-4f16-b972-cded6418ad4a"
+- ID: "ec1e0666-86a6-4110-878d-ec3c411e8155"
+  Hint: Airport
+  Value: "{A6A3C870-3C63-4E48-9512-A54B795CA2CC}"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T165323Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "778c001f-ae2c-4f13-a239-67ad57934986"
+      Hint: Name
+      Value: القاهرة
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "1e9fb4e2-6e43-40d1-95c3-c83113c19b99"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T163133Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T163935Z
+    - ID: "778c001f-ae2c-4f13-a239-67ad57934986"
+      Hint: Name
+      Value: Cairo
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "dde7bff9-a083-4e8e-9976-77d6de7aae2d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\mahmouddahmedd.22@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261203T164031Z

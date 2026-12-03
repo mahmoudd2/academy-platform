@@ -1,0 +1,28 @@
+
+{
+  "namespace": "Students.Mahmoudahmed",
+  "items": {
+    "includes": [
+      {
+        "name": "templates",
+        "path": "/sitecore/templates/Project/mahmoudahmed"
+      },
+      {
+        "name": "branches",
+        "path": "/sitecore/templates/Branches/Project/mahmoudahmed"
+      },
+      {
+        "name": "renderings",
+        "path": "/sitecore/layout/Renderings/Project/mahmoudahmed"
+      },
+      {
+        "name": "presentation",
+        "path": "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Presentation"
+      },
+      {
+        "name": "data",
+        "path": "/sitecore/content/mahmoudahmed/falcon-mahmoudahmed/Data"
+      }
+    ]
+  }
+}

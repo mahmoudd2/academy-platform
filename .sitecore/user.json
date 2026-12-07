@@ -1,0 +1,29 @@
+{
+  "endpoints": {
+    "xmCloud": {
+      "allowWrite": false,
+      "host": "https://xmclouddeploy-api.sitecorecloud.io/",
+      "authority": "https://auth.sitecorecloud.io/",
+      "accessToken": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InpnbnhyQk9IaXJ0WXp4dnl1WVhNZyJ9.eyJodHRwczovL2F1dGguc2l0ZWNvcmVjbG91ZC5pby9jbGFpbXMvb3JnX2lkIjoib3JnX1pUOTV1OVlFZ0ZqZWlSY1oiLCJodHRwczovL2F1dGguc2l0ZWNvcmVjbG91ZC5pby9jbGFpbXMvb3JnX25hbWUiOiJwYXJ0bmVyLXNhbGVzLWVuYWJsZW1lbnQtMSIsImh0dHBzOi8vYXV0aC5zaXRlY29yZWNsb3VkLmlvL2NsYWltcy9vcmdfZGlzcGxheV9uYW1lIjoiUGFydG5lciBTYWxlcyBFbmFibGVtZW50IiwiaHR0cHM6Ly9hdXRoLnNpdGVjb3JlY2xvdWQuaW8vY2xhaW1zL29yZ19hY2NvdW50X2lkIjoiMDAxMU4wMDAwMVV0SFlXUUEzIiwiaHR0cHM6Ly9hdXRoLnNpdGVjb3JlY2xvdWQuaW8vY2xhaW1zL29yZ190eXBlIjoiaW50ZXJuYWwiLCJzY19vcmdfcmVnaW9uIjoiZXV3IiwiaHR0cHM6Ly9hdXRoLnNpdGVjb3JlY2xvdWQuaW8vY2xhaW1zL3JvbGVzIjpbIltPcmdhbml6YXRpb25dXFxPcmdhbml6YXRpb24gVXNlciIsImZiZDU3NzZhLTEzYmQtNGIzOS1jZDdkLTA4ZGY0MDFkYzEwOVxcW1hNQ2xvdWRdXFxBZG1pbiJdLCJodHRwczovL2F1dGguc2l0ZWNvcmVjbG91ZC5pby9jbGFpbXMvZW1haWwiOiJtYWhtb3VkZGFobWVkZC4yMkBnbWFpbC5jb20iLCJodHRwczovL2F1dGguc2l0ZWNvcmVjbG91ZC5pby9jbGFpbXMvY2xpZW50X25hbWUiOiJTaXRlY29yZUFJIERlcGxveSAoQ0xJKSIsImlzcyI6Imh0dHBzOi8vYXV0aC5zaXRlY29yZWNsb3VkLmlvLyIsInN1YiI6ImF1dGgwfDZiMDJiZTFlY2ZkOGI3ZGY0YmRiM2YyYSIsImF1ZCI6WyJodHRwczovL2FwaS5zaXRlY29yZWNsb3VkLmlvIiwiaHR0cHM6Ly9vbmUtc2MtcHJvZHVjdGlvbi5ldS5hdXRoMC5jb20vdXNlcmluZm8iXSwiaWF0IjoxNzk2MzA4OTMwLCJleHAiOjE3OTYzOTUzMzAsInNjb3BlIjoiZW1haWwgaWFtLnVzcl9yb2xlczpyIG9mZmxpbmVfYWNjZXNzIG9wZW5pZCBwbGF0Zm9ybS50ZW5hbnRzOmxpc3QgcHJvZmlsZSIsImF6cCI6IkNoaThFd2ZGbkVlamtzazNTZWQ5aGxhbEdpTTlCMnY3In0.eqJd8Ofv4yc03bSPtmbRqtiRTEe83pTTz5_iPfOjiO4f74gsAVJr2mAvezNmPZAF3Ie2AKIBk0bi5nVRhC_TQKoozLmT7x_5fHYDglJNn_E-rsr2ozbAus2m-vNse2BeSp6q9vu3dRDPHHFwgNCxSpZR6gxY_EwcRXrFmQHOKaxUb9Wb1psy5zEK2KZHOYE0BlBsbJZ0oJEfeF4m2nDOdYUbd_JEKKv97SorRqLy0Alv7-4GEbXc9cb1_G0NucN5uG59gLU2eND1Gd_JmJbJmCXvAU5ay8oEXSosBPANNYdnbTc_K6ht_-SdCoSzYARG8S8diZMHo_in16h9TgSDNQ",
+      "refreshToken": "v1.Mcw1bLNXewJA1gxXI0WATr_A9-cG7sGmtJe9fLNTQ2TZbyk-Ysv6R-wEsO9myKg2dKv8qMBRWUUgPzW-B-Y3Gz8",
+      "refreshTokenParameters": {
+        "organization_id": "org_ZT95u9YEgFjeiRcZ"
+      },
+      "expiresIn": 86400,
+      "lastUpdated": "2026-12-03T14:42:10.5895948Z",
+      "clientId": "Chi8EwfFnEejksk3Sed9hlalGiM9B2v7",
+      "variables": {
+        "xmCloudMonitoringHost": "https://xmcloud-monitoring-api.sitecorecloud.io/"
+      },
+      "audience": "https://api.sitecorecloud.io"
+    },
+    "academy-dev": {
+      "ref": "XmCloud",
+      "allowWrite": true,
+      "host": "https://xmc-partnersaleb5fe-arcsenacade4ffa-academydevddf4.sitecorecloud.io/",
+      "variables": {}
+    }
+  },
+  "$schema": "./schemas/UserConfiguration.schema.json",
+  "defaultEndpoint": "default"
+}
